@@ -28,9 +28,9 @@ In the week of **29 November – 4 December 2026** we are going to hold the 1st 
 
 ***NQS Track:***
 
-9:00am – 12:30pm: *Annabelle Bohrdt:* intro to neural quantum states
+9:00am – 12:30pm (room A.1.500): *Annabelle Bohrdt:* intro to neural quantum states
 
-2:00pm – 5:30pm: *Julius Tirpitz:* hands-on tutorial
+2:00pm – 5:30pm (room A.1.500): *Julius Tirpitz:* hands-on tutorial
 
 ***RL Track:***
 
