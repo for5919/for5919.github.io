@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 290" width="560" height="290" font-family="Georgia, 'Times New Roman', serif">
+  <title>Double cart-pole: cart position x, absolute pole angles theta1 and theta2, applied force F</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d1495b"/>
+    </marker>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#999" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="560" height="290" rx="10" fill="#ffffff"/>
+
+  <!-- track and limits -->
+  <rect x="30" y="232" width="500" height="10" fill="url(#hatch)"/>
+  <line x1="30" y1="232" x2="530" y2="232" stroke="#222" stroke-width="2"/>
+  <line x1="60" y1="120" x2="60" y2="232" stroke="#888" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="500" y1="120" x2="500" y2="232" stroke="#888" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="60" y="112" font-size="15" text-anchor="middle" fill="#666">−x<tspan font-size="11" dy="4">max</tspan></text>
+  <text x="500" y="112" font-size="15" text-anchor="middle" fill="#666">+x<tspan font-size="11" dy="4">max</tspan></text>
+
+  <!-- origin and x -->
+  <line x1="280" y1="232" x2="280" y2="262" stroke="#222" stroke-width="1.5"/>
+  <text x="280" y="280" font-size="15" text-anchor="middle" fill="#222">0</text>
+  <line x1="280" y1="256" x2="348" y2="256" stroke="#222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="315" y="280" font-size="18" font-style="italic" text-anchor="middle" fill="#222">x</text>
+  <line x1="350" y1="232" x2="350" y2="262" stroke="#222" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <!-- cart -->
+  <rect x="310" y="192" width="80" height="32" rx="4" fill="#444"/>
+  <circle cx="326" cy="227" r="6" fill="#222"/>
+  <circle cx="374" cy="227" r="6" fill="#222"/>
+
+  <!-- force -->
+  <line x1="240" y1="208" x2="306" y2="208" stroke="#d1495b" stroke-width="3" marker-end="url(#arrow-red)"/>
+  <text x="250" y="198" font-size="18" font-style="italic" fill="#d1495b">F</text>
+  <text x="110" y="186" font-size="13" fill="#d1495b">action 1: F = +10 N</text>
+  <text x="110" y="202" font-size="13" fill="#d1495b">action 0: F = −10 N</text>
+
+  <!-- vertical references (angles are absolute: both measured from the vertical) -->
+  <line x1="350" y1="192" x2="350" y2="112" stroke="#888" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="372" y1="110" x2="372" y2="32" stroke="#888" stroke-width="1.5" stroke-dasharray="5,4"/>
+
+  <!-- poles: theta1 = 15 deg, theta2 = 35 deg, l = 85 px each -->
+  <line x1="350" y1="192" x2="372" y2="109.9" stroke="#00798c" stroke-width="5" stroke-linecap="round"/>
+  <line x1="372" y1="109.9" x2="420.8" y2="40.3" stroke="#00798c" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="350" cy="192" r="5" fill="#fff" stroke="#222" stroke-width="2"/>
+  <circle cx="372" cy="109.9" r="8" fill="#00798c"/>
+  <circle cx="420.8" cy="40.3" r="8" fill="#00798c"/>
+  <text x="384" y="116" font-size="16" font-style="italic" fill="#00798c">m<tspan font-size="11" dy="4">1</tspan></text>
+  <text x="433" y="44" font-size="16" font-style="italic" fill="#00798c">m<tspan font-size="11" dy="4">2</tspan></text>
+  <text x="370" y="160" font-size="16" font-style="italic" fill="#00798c">ℓ<tspan font-size="11" dy="4">1</tspan></text>
+  <text x="404" y="88" font-size="16" font-style="italic" fill="#00798c">ℓ<tspan font-size="11" dy="4">2</tspan></text>
+
+  <!-- angles -->
+  <path d="M 350 142 A 50 50 0 0 1 362.9 143.7" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="326" y="138" font-size="18" font-style="italic" fill="#222">θ<tspan font-size="12" dy="4">1</tspan></text>
+  <path d="M 372 64.9 A 45 45 0 0 1 397.8 73.0" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="350" y="62" font-size="18" font-style="italic" fill="#222">θ<tspan font-size="12" dy="4">2</tspan></text>
+
+  <!-- gravity -->
+  <line x1="480" y1="30" x2="480" y2="74" stroke="#222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="490" y="58" font-size="18" font-style="italic" fill="#222">g</text>
+</svg>

@@ -1,0 +1,9 @@
+# Fallback for Intel (x86) Macs: newer JAX has no wheels for this platform.
+#   pip install -r requirements-intel-mac.txt
+jax[cpu]==0.4.38
+optax==0.2.4
+numpy<2.2
+matplotlib
+jupyterlab
+ipykernel
+-e .

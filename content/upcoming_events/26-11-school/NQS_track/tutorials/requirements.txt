@@ -1,0 +1,12 @@
+# Exact environment for running the tutorial notebooks of Sessions A, B and C locally (Python >= 3.12).
+# Mirrors the pins in pyproject.toml (checked by tests/test_pins.py).
+# Use a fresh virtual environment: installing this into an existing environment
+# (e.g. one with NetKet) would change its jax/numpy versions.
+jax==0.12.0.1
+jaxlib==0.12.0.1
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+optax==0.2.9
+jupyterlab==4.6.6
+ipykernel==7.4.0

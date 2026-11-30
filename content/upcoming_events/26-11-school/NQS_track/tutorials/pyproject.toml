@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nqs_tutorial"
+version = "0.1.0"
+description = "Helper code for the MLCQS 2026 hands-on tutorials on neural quantum states (Sessions A, B and C)"
+readme = "README.md"
+requires-python = ">=3.12"  # jax 0.12 requires Python >= 3.12 (Colab runs 3.13)
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+# All versions are pinned exactly, on purpose: every participant runs the same code
+# on the same versions. Bump them together and re-run `make execute` + `make test`.
+dependencies = [
+    "jax==0.12.0.1",
+    "jaxlib==0.12.0.1",
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "matplotlib==3.11.2",
+    "optax==0.2.9",  # Sessions A and B (ground states)
+]
+
+[project.optional-dependencies]
+# For students running the notebook locally instead of on Colab.
+notebook = [
+    "jupyterlab==4.6.6",
+    "ipykernel==7.4.0",
+]
+# Everything needed to edit, execute and strip the notebooks (maintainers).
+dev = [
+    "nqs_tutorial[notebook]",
+    "nbformat==5.11.1",
+    "nbconvert==7.17.2",
+    "nbclient==0.11.0",
+    "pytest==9.2.0",
+]
+
+[tool.setuptools]
+packages = ["nqs_tutorial"]
+# Sessions A and B use the single-file module notebooks/nqs_helpers.py. It is installed as a
+# top-level module, so `import nqs_helpers` also works on Colab after the pip install.
+py-modules = ["nqs_helpers"]
+
+[tool.setuptools.package-dir]
+nqs_tutorial = "nqs_tutorial"
+"" = "notebooks"  # where py-modules are looked up
