@@ -17,11 +17,11 @@ In the week of **29 November – 4 December 2026** we are going to hold the 1st 
 
 **Mon (Nov 30):**
 
-1:45 – 2:00pm: intro, *Marin Bukov*
+1:45 – 2:00pm (room A.1.500): intro, *Marin Bukov*
 
 ***Joint track:***
 
-2:00pm – 6:00pm: *Maximilian Naegele:* Introduction to Deep Learning in JAX
+2:00pm – 6:00pm (room A.1.500): *Maximilian Naegele:* Introduction to Deep Learning in JAX
 
 
 **Tue (Dec 1):**
@@ -34,44 +34,44 @@ In the week of **29 November – 4 December 2026** we are going to hold the 1st 
 
 ***RL Track:***
 
-9:00am – 12:30pm: *Marin Bukov:* introduction to RL 
+9:00am – 12:30pm (room A.2.500): *Marin Bukov:* introduction to RL 
 
-2:00pm – 5:30pm: *Giovanni Cemin:* hands-on tutorial
+2:00pm – 5:30pm (room A.2.500): *Giovanni Cemin:* hands-on tutorial
 
 
 **Wed (Dec 2):**
 
 ***NQS Track:***
 
-9:00am – 12:30pm: *Annabelle Bohrdt:* fermionic NQS
+9:00am – 12:30pm (room A.1.500): *Annabelle Bohrdt:* fermionic NQS
 
-2:00pm – 5:30pm: *Julius Tirpitz:* hands-on tutorial
+2:00pm – 5:30pm (room A.1.500): *Julius Tirpitz:* hands-on tutorial
 
 ***RL Track:***
 
-9:00am – 12:30pm: *Marin Bukov:* RL for quantum control
+9:00am – 12:30pm (room A.2.500): *Marin Bukov:* RL for quantum control
 
-2:00pm – 5:30pm: *Giovanni Cemin:* hands-on tutorial
+2:00pm – 5:30pm (room A.2.500): *Giovanni Cemin:* hands-on tutorial
 
 
 **Thu (Dec 3):**
 
 ***NQS Track:***
 
-9:00am – 12:30pm: *Markus Heyl:* Solving Quantum Dynamics with Neural Quantum States
+9:00am – 12:30pm (room A.1.500): *Markus Heyl:* Solving Quantum Dynamics with Neural Quantum States
 
-2:00pm – 5:30pm: *Marc Machaczek:* hands-on tutorial
+2:00pm – 5:30pm (room A.1.500): *Marc Machaczek:* hands-on tutorial
 
 ***RL Track:***
 
-9:00am – 12:30pm: *Florian Marquardt:* RL for quantum error correction
+9:00am – 12:30pm (room A.2.500): *Florian Marquardt:* RL for quantum error correction
 
-2:00pm – 5:30pm: *Aritra Lahiri:* hands-on tutorial
+2:00pm – 5:30pm (room A.2.500): *Aritra Lahiri:* hands-on tutorial
 
 
 **Fri (Dec 4):**
 
-***Joint track: research talks***
+***Joint track (room A.1.500): research talks***
 
 9:00am – 9:40am: *Julius Tirpitz:* Neural-quantum-state-based downfolding of the three-band Emery model for cuprates and nickelates
 
