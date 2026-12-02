@@ -1,0 +1,201 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.2cm]{geometry}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{amssymb}
+
+% Define Colors based on MPI corporate identity
+\definecolor{mpiblue}{HTML}{003366}
+\definecolor{mpiorange}{HTML}{F29400}
+\definecolor{darkgray}{HTML}{333333}
+\definecolor{lightgray}{HTML}{EBF0F5}
+\definecolor{pagebg}{HTML}{F4F7FA} % Soft, modern background color
+
+\pagestyle{empty}
+\tcbset{boxrule=0.5pt}
+
+\begin{document}
+	\pagecolor{pagebg} % Set page background color
+	
+	% Top Banner with FOR 5919 Logo
+	\begin{tcolorbox}[
+		colback=mpiblue,
+		colframe=mpiblue,
+		arc=2mm,
+		left=0.8cm,right=0.8cm,top=0.4cm,bottom=0.4cm
+		]
+		\color{white}
+		\begin{minipage}[c]{0.72\textwidth}
+			{\large\bfseries SCHOOL FOR PHD AND MASTER STUDENTS}\\[0.12cm]
+			{\huge\bfseries Machine Learning for Complex Quantum Systems}
+		\end{minipage}\hfill
+		\begin{minipage}[c]{0.24\textwidth}
+			\raggedleft
+			\includegraphics[width=\linewidth,height=1.8cm,keepaspectratio]{for5919_logo.png}
+		\end{minipage}\\[0.2cm]
+		\rule{\textwidth}{0.4pt}\\[0.2cm]
+		{\large\bfseries 29 November -- 4 December 2026} \hfill {\small\textbf{venue:} Max Planck Institute for the Science of Light, Erlangen}
+	\end{tcolorbox}
+	
+	\vspace{0.3cm}
+	
+	% Main Content - Two Columns
+	\noindent
+	\begin{minipage}[t]{0.56\textwidth}
+		\strut
+		\vspace*{0.25cm}
+		
+		{\color{mpiblue}\Large\bfseries About the School}
+		\vspace{0.3cm}
+		
+		Are you fascinated by the intersection of artificial intelligence and quantum physics? This specialized school invites PhD and Master students to explore cutting-edge machine learning techniques applied to complex quantum systems.
+		\vspace{0.2cm}
+		
+		Organized as part of the Research Unit FOR 5919 (\url{https://for5919.github.io/}), the program combines theoretical lectures with comprehensive hands-on coding tutorials to bridge foundational concepts with active research.
+		
+		\vspace{0.35cm}
+		{\color{mpiblue}\Large\bfseries Specialized Parallel Tracks}
+		\vspace{0.15cm}
+		
+		Participants choose one of two specialized tracks during Days 2–4:
+		\begin{itemize}[label=\textcolor{mpiblue}{$\blacksquare$}, leftmargin=*, itemsep=4pt, topsep=2pt]
+			\item \textbf{Track 1: Neural Quantum States (NQS)} \\
+			Focuses on representing complex many-body wave functions using neural network architectures, variational Monte Carlo, and ground state searches. No prior knowledge in NQS required!
+			\item \textbf{Track 2: Reinforcement Learning (RL) for Quantum Tech} \\
+			Covers the fundamentals of RL, strategies for quantum control optimization, quantum error correction protocols, and quantum circuit dynamics. No prior knowledge of RL required!
+		\end{itemize}
+		
+		\vspace{0.35cm}
+		{\color{mpiblue}\Large\bfseries Program Schedule}
+		\vspace{0.15cm}
+		
+		\begin{enumerate}[label=\textbf{\color{mpiblue}Phase \arabic*:}, leftmargin=*, itemsep=4pt, topsep=2pt]
+			\item \textbf{Day 1 (Nov 30, 1:30 PM Kick-off)} \\
+			Introduction to deep learning, neural network architectures, and optimization.
+			\item \textbf{Days 2--4 (Dec 1--Dec 3)} \\
+			Intensive track-specific lectures and interactive track-oriented hands-on programming tutorials.
+			\item \textbf{Day 5 (Dec 4, Ends 12:30 PM)} \\
+			Joint scientific session featuring contemporary research talks.
+		\end{enumerate}
+		
+		\vspace{0.35cm}
+		{\color{mpiblue}\Large\bfseries Prerequisites \& Logistics}
+		\vspace{0.15cm}
+		
+		\begin{itemize}[label=\textcolor{mpiblue}{$\rightarrow$}, leftmargin=*, itemsep=3pt, topsep=2pt]
+			\item Basic understanding of quantum mechanics \& Python proficiency.
+			\item No prior deep learning/machine learning experience required.
+			\item \textbf{\color{red}Laptop Required:} Participants must bring their own laptops for hands-on numerical and coding sessions.
+		\end{itemize}
+		
+		\vspace{0.5cm}
+		% Bottom Left Corner Logos (MPL & DFG)
+		\noindent
+		\begin{minipage}[c]{0.48\linewidth}
+			\centering
+	       \includegraphics[height=1.0cm,keepaspectratio]{mpl-logo.png}
+		\end{minipage}\hfill
+		\begin{minipage}[c]{0.48\linewidth}
+			\centering
+			\includegraphics[height=0.70cm,keepaspectratio]{dfg-logo.png}
+		\end{minipage}
+	\end{minipage}%
+	\hfill
+	\begin{minipage}[t]{0.40\textwidth}
+		\strut
+		
+		% Graphic Banner
+		\begin{tcolorbox}[
+			colframe=mpiblue,
+			colback=white,
+			arc=0mm,
+			boxsep=0pt,left=0pt,right=0pt,top=0pt,bottom=0pt
+			]
+			\centering
+			\includegraphics[width=\linewidth, keepaspectratio]{image.jpeg}
+		\end{tcolorbox}
+		
+		\vspace{0.25cm}
+		
+		\begin{tcolorbox}[
+			colback=lightgray,
+			colframe=mpiblue,
+			arc=2mm,
+			top=0.25cm,bottom=0.25cm,left=0.35cm,right=0.35cm
+			]
+			{\color{mpiblue}\large\bfseries Lecturers}\\[0.12cm]
+			\small
+			\textbf{NQS Track:}\\
+			$\rightarrow$ \textbf{Annabelle Bohrdt} (LMU Munich)\\
+			$\rightarrow$ \textbf{Markus Heyl} (Univ. of Augsburg)
+			
+			\vspace{0.15cm}
+			\textbf{RL Track:}\\
+			$\rightarrow$ \textbf{Florian Marquardt} (MPL Erlangen)\\
+			$\rightarrow$ \textbf{Marin Bukov} (MPI-PKS Dresden)
+			
+			\vspace{0.2cm}
+			\rule{\linewidth}{0.4pt}
+			\vspace{0.12cm}
+			
+			{\color{mpiblue}\large\bfseries Application Details}\\[0.1cm]
+			\small
+			{\color{red}\textbf{Deadline:} September 30, 2026}\\
+			\textbf{Registration Fee:} free (approval required)\\
+			\textbf{Venue:} Max Planck Institute for the Science of Light, Erlangen\\
+			\textbf{Accommodation:} self-organized (see website for local suggestions)
+			
+			\vspace{0.2cm}
+			\rule{\linewidth}{0.4pt}
+			\vspace{0.12cm}
+			
+			{\color{mpiblue}\large\bfseries Website \& Application}\\[0.1cm]
+			\small
+			\url{https://indico.mlcqs.de/event/1/}
+			
+			\vspace{0.15cm}
+
+            \begin{center}
+                \begin{tcolorbox}[
+                    colback=white,
+                    colframe=gray,
+                    width=2.5cm,
+                    height=2.5cm,
+                    arc=1mm,
+                    valign=center,
+                    halign=center,
+                    % Removing default internal padding so the QR code fills the box properly
+                    top=0mm, bottom=0mm, left=-0.5mm, right=0mm 
+                    ]
+                    \includegraphics[width=2.3cm,height=2.3cm,keepaspectratio]{mlcqs_school-01.png}
+                \end{tcolorbox}
+            \end{center}
+            
+			\vspace{0.12cm}
+			\rule{\linewidth}{0.4pt}
+			\vspace{0.12cm}
+			
+			{\color{mpiblue}\large\bfseries Contact}\\[0.1cm]
+			\small
+			Ms. Julia Stier\\
+			\href{mailto:julia.stier@verwaltung.uni-regensburg.de}{\scriptsize julia.stier@verwaltung.uni-regensburg.de}
+		\end{tcolorbox}
+	\end{minipage}
+	
+	\vfill
+	
+	% Footer
+	\begin{tcolorbox}[
+		colback=mpiblue,
+		colframe=mpiblue,
+		arc=2mm,
+		left=0.5cm,right=0.5cm,top=0.2cm,bottom=0.2cm
+		]
+		\color{white}\footnotesize\centerline{Max Planck Institute for the Science of Light $\bullet$ Organized as part of Research Unit FOR 5919}
+	\end{tcolorbox}
+	
+\end{document}
